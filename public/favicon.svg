@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- 表盘外圈：深蓝渐变背景 -->
+  <defs>
+    <radialGradient id="dial" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#1e2a4a"/>
+      <stop offset="100%" stop-color="#05070d"/>
+    </radialGradient>
+  </defs>
+  <circle cx="32" cy="32" r="30" fill="url(#dial)" stroke="#2b3a5c" stroke-width="2"/>
+
+  <!-- 12 个年刻度（每 30° 一个，象征百年外圈） -->
+  <g stroke="#c7d2fe" stroke-width="2" stroke-linecap="round">
+    <line x1="32" y1="6"  x2="32" y2="11"/>
+    <line x1="32" y1="58" x2="32" y2="53"/>
+    <line x1="6"  y1="32" x2="11" y2="32"/>
+    <line x1="58" y1="32" x2="53" y2="32"/>
+  </g>
+  <g stroke="#5b6a8a" stroke-width="1.2" stroke-linecap="round">
+    <line x1="45"   y1="9.5"  x2="43"   y2="13"/>
+    <line x1="54.5" y1="19"   x2="51"   y2="21"/>
+    <line x1="54.5" y1="45"   x2="51"   y2="43"/>
+    <line x1="45"   y1="54.5" x2="43"   y2="51"/>
+    <line x1="19"   y1="54.5" x2="21"   y2="51"/>
+    <line x1="9.5"  y1="45"   x2="13"   y2="43"/>
+    <line x1="9.5"  y1="19"   x2="13"   y2="21"/>
+    <line x1="19"   y1="9.5"  x2="21"   y2="13"/>
+  </g>
+
+  <!-- 黄色年针（指向 2 点钟方向，象征"已走过百年的一段"） -->
+  <line x1="32" y1="32" x2="48" y2="20"
+        stroke="#facc15" stroke-width="3" stroke-linecap="round"/>
+  <!-- 白色时针 -->
+  <line x1="32" y1="32" x2="32" y2="18"
+        stroke="#e2e8f0" stroke-width="3" stroke-linecap="round"/>
+  <!-- 红色秒针 -->
+  <line x1="32" y1="32" x2="42" y2="42"
+        stroke="#f43f5e" stroke-width="1.6" stroke-linecap="round"/>
+
+  <!-- 中心圆点 -->
+  <circle cx="32" cy="32" r="2.5" fill="#f43f5e"/>
+</svg>

@@ -57,6 +57,8 @@ my-clock/
 ├─ package.json            # 项目元数据与依赖
 ├─ vite.config.js          # Vite 构建配置
 ├─ LICENSE                 # 开源许可证（MIT）
+├─ public/
+│  └─ favicon.svg          # 浏览器标签页图标（SVG 矢量百年时钟）
 └─ src/
    ├─ main.js              # Vue 应用挂载入口
    ├─ style.css            # 全局样式
