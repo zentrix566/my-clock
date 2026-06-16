@@ -2,7 +2,7 @@
 
 一个用 Vue 3 实现的"百年表盘"时钟。
 
-## 项目目的
+## 项目简介
 
 把"时间"换一种尺度去看：当一根指针扫过整圈代表的不是 60 秒、12 小时，而是**整整一百年**的时候，每一年、每一秒都被放进了同一张盘面上。
 
@@ -14,20 +14,55 @@
 - **数字读数**：表盘下方同时给出 `时:分:秒`、当前日期、以及"百年中的第 N 年"。
 - **自动定位世纪**：默认显示当前所处的世纪（例如 2026 年时为 `2000 – 2099`）。
 
-## 项目结构
+## 运行方式
+
+安装依赖：
+
+```bash
+npm install
+```
+
+启动开发服务器（默认地址 http://localhost:5173，会自动打开浏览器）：
+
+```bash
+npm run dev
+```
+
+构建生产产物到 `dist/` 目录：
+
+```bash
+npm run build
+```
+
+本地预览构建后的产物：
+
+```bash
+npm run preview
+```
+
+## 常用命令
+
+| 命令 | 说明 |
+|---|---|
+| `npm install` | 安装项目依赖 |
+| `npm run dev` | 启动 Vite 开发服务器，支持热更新 |
+| `npm run build` | 打包生产版本到 `dist/` |
+| `npm run preview` | 在本地预览 `dist/` 中的构建产物 |
+
+## 目录结构
 
 ```
 my-clock/
-├─ index.html
-├─ package.json
-├─ vite.config.js
-├─ LICENSE
+├─ index.html              # 应用入口 HTML
+├─ package.json            # 项目元数据与依赖
+├─ vite.config.js          # Vite 构建配置
+├─ LICENSE                 # 开源许可证（MIT）
 └─ src/
-   ├─ main.js
-   ├─ style.css
-   ├─ App.vue
+   ├─ main.js              # Vue 应用挂载入口
+   ├─ style.css            # 全局样式
+   ├─ App.vue              # 根组件，组合标题与表盘
    └─ components/
-      └─ CenturyClock.vue   # 百年表盘组件
+      └─ CenturyClock.vue  # 百年表盘组件（外圈年刻度 + 内层时分秒）
 ```
 
 ## 作者
